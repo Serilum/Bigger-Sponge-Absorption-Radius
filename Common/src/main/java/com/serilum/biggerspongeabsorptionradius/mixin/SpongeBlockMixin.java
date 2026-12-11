@@ -2,7 +2,7 @@ package com.serilum.biggerspongeabsorptionradius.mixin;
 
 import com.google.common.collect.Lists;
 import com.mojang.datafixers.util.Pair;
-import com.natamus.collective.functions.BlockPosFunctions;
+import com.serilum.collective.functions.BlockPosFunctions;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.tags.FluidTags;
@@ -17,6 +17,7 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+
 
 import java.util.List;
 import java.util.Queue;
